@@ -1,60 +1,53 @@
-# Adrian Omuoso (Mt3ndawili)
- 
-**Web3 Infrastructure • Blockchain Engineering • Cooperative Finance Systems • Mechatronics • AI & Automation • Robotics • IoT Systems • Decentralized Governance**
- 
-I build protocol-level infrastructure on Sui Move, with a focus on cooperative finance primitives, ZK-based credit systems, and cross-chain settlement. My mechatronics background pulls me toward the hardware/software boundary — DePIN, sensor networks, on-chain identity for physical systems.
- 
-My work focuses on:
- 
-- on-chain protocols & smart contract architecture
-- ZK proof systems for real-world data attestation
-- cross-chain messaging & settlement
-- cooperative finance primitives (treasury, loans, reputation, governance)
-- developer education & open-source tooling
-I care about system design that holds up against capability misuse, not just the happy path — and about building infrastructure for problems that are specifically African before they're specifically blockchain.
- 
----
- 
-### Core Engineering Areas
- 
-**Blockchain Engineering**
-- Sui Move — object-centric state, capability-based access control
-- Stellar — stable-value rails, on/off-ramp design
-- Wormhole — cross-chain messaging
-- Smart contract architecture & capability hierarchies (AdminCap / FounderCap / MemberCap)
-- Token & credential design (tiered, non-transferable credentials)
-- Smart contract security practices (Move's resource safety model vs. Solidity's reentrancy/overflow classes)
-**Zero-Knowledge Systems**
-- Noir / Circom
-- Groth16 / Barretenberg
-- R1CS, polynomial commitments
-- Witness design for converting off-chain events into verifiable credentials
-**Languages & Backend**
-- Rust
-- TypeScript
-- Python (foundational)
-- React / Vite, `@mysten/dapp-kit`
-**Fintech & Cooperative Finance Infrastructure**
-- Chama / SACCO financial mechanics
-- M-Pesa-adjacent payment confirmation flows
-- Credit scoring from informal financial history
-- Regulatory context: SASRA / CBK environment
-**Systems & Tooling**
-- Linux (WSL2 / Fedora), toolchain management
-- PCB design — EasyEDA, Arduino
-- Edge compute + on-chain settlement patterns (DePIN)
----
- 
-### Current Focus
- 
-- Cooperative finance infrastructure on Sui (treasury, loans, reputation modules)
-- ZK credit-bootstrapping using real-world payment confirmations as witnesses
-- Cross-chain architecture connecting Sui, Stellar, and Wormhole
-- Shielded payments research (Zcash) for African student use cases
-- Teaching Move fundamentals and ZK basics to a 50+ member university blockchain community
----
- 
-### Open Source & Community ###
-Find Me
- 
-- GitHub: [@Om-so98](https://github.com/Om-so98)
+![Deep navy systems diagram with electric blue, cyan and violet network paths](assets/profile-header.svg)
+
+# Adrian Omuoso <sub>(Mt3ndawili)</sub>
+
+### Systems and blockchain infrastructure for real-world needs
+
+I’m a mechatronics-trained builder interested in practical technology for Africa. I work across Rust, Move, Solana and Sui, with a growing focus on cryptographic verification, privacy-aware finance and the systems that connect digital services to the physical world.
+
+My engineering lens is shaped by trust boundaries, failure modes and the people a system is meant to serve—not just the happy path.
+
+## What I build
+
+- **Protocol foundations** — on-chain programs, governance and access-control systems.
+- **Privacy-aware financial systems** — cooperative finance ideas, zero-knowledge research and private everyday payment experiences.
+- **Infrastructure at the physical edge** — exploring how cryptography, cross-chain systems, AI and connected devices can support real operations.
+
+## Current focus
+
+- Building Solana program foundations with **Rust and Anchor**.
+- Working with **Move and Sui**, especially resource-oriented state and authorization.
+- Learning and applying **zero-knowledge** concepts to identity, payments and real-world data.
+- Exploring **cross-chain verification** and **AI infrastructure** with careful attention to trust assumptions.
+
+## Technical ecosystem
+
+| Area | Tools and topics |
+| --- | --- |
+| **Languages** | `Rust` · `Move` · `TypeScript` · `Python` (foundational) |
+| **Blockchains** | `Solana / Anchor` · `Sui` · `Stellar` · `Zcash` |
+| **Protocols and research** | `Wormhole` · `Noir` · `Circom` · `Groth16` · cooperative finance |
+| **Systems** | Linux · mechatronics · IoT · React / Vite |
+
+## Selected work
+
+### [Land Registry — Move](https://github.com/Om-so98/land_registry)
+
+An early Move package exploring on-chain land-record creation and ownership transfers. This is an experiment, not a claim that blockchain alone solves land-registry problems.
+
+### [ZKPay Campus](https://github.com/Om-so98/zkpay-campus)
+
+Architecture and proposal work for private, everyday Zcash payments in Kenyan university communities. **Pre-build:** the repository currently contains design documentation, not a shipped wallet.
+
+## Community and open source
+
+I help teach Move fundamentals and zero-knowledge basics in a university blockchain community of **50+ members**. I’m interested in open-source work that makes complex infrastructure easier to understand, verify and build on.
+
+## GitHub activity
+
+My contribution history is shown by GitHub’s native profile graph. [Browse my public repositories](https://github.com/Om-so98?tab=repositories) or [view my contribution activity](https://github.com/Om-so98?tab=overview).
+
+## Connect
+
+[GitHub](https://github.com/Om-so98) · [X](https://x.com/OmuosoH85685)

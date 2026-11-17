@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Systems, protocols, infrastructure</title>
+  <desc id="description">A deep navy technical blueprint with connected network nodes and electric blue, cyan and violet accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.58" stop-color="#0c1730"/>
+      <stop offset="1" stop-color="#17112f"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36d9f5"/>
+      <stop offset="0.55" stop-color="#5485ff"/>
+      <stop offset="1" stop-color="#a375ff"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#9ab8ff" stroke-opacity=".07" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.2" fill="#69bfff" fill-opacity=".22"/>
+    </pattern>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#426dff" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#426dff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <ellipse cx="1000" cy="145" rx="340" ry="225" fill="url(#glow)"/>
+
+  <path d="M0 278H1200" stroke="url(#signal)" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M0 278H185" stroke="#51e0f1" stroke-width="3"/>
+
+  <g fill="none" stroke="url(#signal)" stroke-width="1.5" stroke-opacity=".72">
+    <path d="M740 64h92l55 55h110l65-65h84"/>
+    <path d="M785 224h72l53-53h109l54 54h91"/>
+    <path d="M887 119v52M997 119v52M1062 54v65M1062 225v-54"/>
+    <path d="M832 64v-26h88M910 224v33h-79" stroke-opacity=".38"/>
+  </g>
+  <g fill="#091426" stroke="url(#signal)" stroke-width="2">
+    <circle cx="740" cy="64" r="5"/><circle cx="832" cy="64" r="5"/>
+    <circle cx="887" cy="119" r="6"/><circle cx="997" cy="119" r="5"/>
+    <circle cx="1062" cy="54" r="5"/><circle cx="1146" cy="54" r="5"/>
+    <circle cx="785" cy="224" r="5"/><circle cx="857" cy="224" r="5"/>
+    <circle cx="910" cy="171" r="6"/><circle cx="1019" cy="171" r="5"/>
+    <circle cx="1073" cy="225" r="5"/><circle cx="1164" cy="225" r="5"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <text x="76" y="103" fill="#69ddf3" font-size="13" letter-spacing="3.2">BUILDING WITH SYSTEMS IN MIND</text>
+    <text x="72" y="169" fill="#f2f6ff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="43" font-weight="650" letter-spacing="-.8">SYSTEMS</text>
+    <text x="278" y="169" fill="#8b9bb9" font-size="25">/</text>
+    <text x="306" y="169" fill="#f2f6ff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="43" font-weight="650" letter-spacing="-.8">PROTOCOLS</text>
+    <text x="592" y="169" fill="#8b9bb9" font-size="25">/</text>
+    <text x="620" y="169" fill="#f2f6ff" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="43" font-weight="650" letter-spacing="-.8">INFRASTRUCTURE</text>
+    <text x="76" y="215" fill="#a8b7d3" font-size="15" letter-spacing=".3">Engineering for real-world needs across code, people and place.</text>
+  </g>
+
+  <g fill="#67dcf2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5">
+    <text x="740" y="31">TRUST</text><text x="1004" y="94">VERIFY</text><text x="1090" y="260">CONNECT</text>
+  </g>
+</svg>
