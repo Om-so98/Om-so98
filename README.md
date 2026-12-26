@@ -30,11 +30,6 @@ Rust + Anchor · Move and Sui · zero-knowledge · privacy-aware finance · cros
 
 </div>
 
-## Selected work
-
-- [**Land Registry — Move**](https://github.com/Om-so98/land_registry) · Early experiment in on-chain land records and ownership transfers.
-- [**ZKPay Campus**](https://github.com/Om-so98/zkpay-campus) · Design proposal for private Zcash payments in Kenyan university communities; pre-build, with no shipped wallet.
-
 I help teach Move and zero-knowledge fundamentals in a university blockchain community of **50+ members**.
 
 ## GitHub activity
