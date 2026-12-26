@@ -1,53 +1,42 @@
-![Deep navy systems diagram with electric blue, cyan and violet network paths](assets/profile-header.svg)
+<div align="center">
 
-# Adrian Omuoso <sub>(Mt3ndawili)</sub>
+<img src="assets/profile-header.svg" alt="Systems, protocols and infrastructure in a deep navy, blue, cyan and violet palette" width="100%" />
 
-### Systems and blockchain infrastructure for real-world needs
+# Adrian Omuoso
 
-I’m a mechatronics-trained builder interested in practical technology for Africa. I work across Rust, Move, Solana and Sui, with a growing focus on cryptographic verification, privacy-aware finance and the systems that connect digital services to the physical world.
+**Mt3ndawili** · Systems and blockchain infrastructure for real-world needs
 
-My engineering lens is shaped by trust boundaries, failure modes and the people a system is meant to serve—not just the happy path.
+Mechatronics-trained builder exploring decentralized technology for real-world infrastructure in Africa.
 
-## What I build
+[GitHub](https://github.com/Om-so98) · [X](https://x.com/OmuosoH85685)
 
-- **Protocol foundations** — on-chain programs, governance and access-control systems.
-- **Privacy-aware financial systems** — cooperative finance ideas, zero-knowledge research and private everyday payment experiences.
-- **Infrastructure at the physical edge** — exploring how cryptography, cross-chain systems, AI and connected devices can support real operations.
+</div>
 
-## Current focus
+## Focus
 
-- Building Solana program foundations with **Rust and Anchor**.
-- Working with **Move and Sui**, especially resource-oriented state and authorization.
-- Learning and applying **zero-knowledge** concepts to identity, payments and real-world data.
-- Exploring **cross-chain verification** and **AI infrastructure** with careful attention to trust assumptions.
+Rust + Anchor · Move and Sui · zero-knowledge · privacy-aware finance · cross-chain systems
 
-## Technical ecosystem
+## Tech
 
-| Area | Tools and topics |
-| --- | --- |
-| **Languages** | `Rust` · `Move` · `TypeScript` · `Python` (foundational) |
-| **Blockchains** | `Solana / Anchor` · `Sui` · `Stellar` · `Zcash` |
-| **Protocols and research** | `Wormhole` · `Noir` · `Circom` · `Groth16` · cooperative finance |
-| **Systems** | Linux · mechatronics · IoT · React / Vite |
+<div align="center">
+
+<img src="https://img.shields.io/badge/Rust-172033?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
+<img src="https://img.shields.io/badge/Move-2563EB?style=for-the-badge" alt="Move" />
+<img src="https://img.shields.io/badge/Solana-172033?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" />
+<img src="https://img.shields.io/badge/Sui-172033?style=for-the-badge&logo=sui&logoColor=6FBCF0" alt="Sui" />
+<img src="https://img.shields.io/badge/Stellar-172033?style=for-the-badge&logo=stellar&logoColor=7D00FF" alt="Stellar" />
+<img src="https://img.shields.io/badge/TypeScript-172033?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python%20(foundational)-172033?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python, foundational" />
+
+</div>
 
 ## Selected work
 
-### [Land Registry — Move](https://github.com/Om-so98/land_registry)
+- [**Land Registry — Move**](https://github.com/Om-so98/land_registry) · Early experiment in on-chain land records and ownership transfers.
+- [**ZKPay Campus**](https://github.com/Om-so98/zkpay-campus) · Design proposal for private Zcash payments in Kenyan university communities; pre-build, with no shipped wallet.
 
-An early Move package exploring on-chain land-record creation and ownership transfers. This is an experiment, not a claim that blockchain alone solves land-registry problems.
-
-### [ZKPay Campus](https://github.com/Om-so98/zkpay-campus)
-
-Architecture and proposal work for private, everyday Zcash payments in Kenyan university communities. **Pre-build:** the repository currently contains design documentation, not a shipped wallet.
-
-## Community and open source
-
-I help teach Move fundamentals and zero-knowledge basics in a university blockchain community of **50+ members**. I’m interested in open-source work that makes complex infrastructure easier to understand, verify and build on.
+I help teach Move and zero-knowledge fundamentals in a university blockchain community of **50+ members**.
 
 ## GitHub activity
 
-My contribution history is shown by GitHub’s native profile graph. [Browse my public repositories](https://github.com/Om-so98?tab=repositories) or [view my contribution activity](https://github.com/Om-so98?tab=overview).
-
-## Connect
-
-[GitHub](https://github.com/Om-so98) · [X](https://x.com/OmuosoH85685)
+[![GitHub stats for Om-so98](https://github-stats-extended.vercel.app/api?username=Om-so98&show_icons=true&hide_border=true&bg_color=0B1020&title_color=38BDF8&text_color=C4B5FD&icon_color=818CF8)](https://github.com/stats-organization/github-stats-extended)
