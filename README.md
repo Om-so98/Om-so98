@@ -4,9 +4,9 @@
 
 # Adrian Omuoso
 
-**Mt3ndawili** · Systems and blockchain infrastructure for real-world needs
+**Blockchain Infrastructure Engineer** · Rust · Cryptography · Cross-chain Interoperability · Blockchain Systems Architecture
 
-Mechatronics-trained builder exploring decentralized technology for real-world infrastructure in Africa.
+Mechatronics-trained builder exploring blockchain systems for real-world infrastructure in Africa.
 
 [GitHub](https://github.com/Om-so98) · [X](https://x.com/OmuosoH85685)
 
@@ -29,8 +29,6 @@ Rust + Anchor · Move and Sui · zero-knowledge · privacy-aware finance · cros
 <img src="https://img.shields.io/badge/Python%20(foundational)-172033?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python, foundational" />
 
 </div>
-
-I help teach Move and zero-knowledge fundamentals in a university blockchain community of **50+ members**.
 
 ## GitHub activity
 
